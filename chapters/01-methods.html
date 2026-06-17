@@ -1,0 +1,47 @@
+<section class="chapter" id="ch1" data-title="方法與證據品質">
+  <h2 class="ch-title"><span class="ch-num">方法</span> 我們怎麼找證據、怎麼評等級?</h2>
+
+  <p class="lead">這不是一篇普通的網路懶人包。每個判定都來自可追溯的系統化流程:把問題寫成 PICO、跨多庫檢索、只留高影響力期刊、逐篇驗證 DOI 真實存在、再以二階段篩選挑出最相關研究,最後逐題評 GRADE 證據確定性,並請獨立的 OpenEvidence 交叉查核。</p>
+
+  <h3>四個 PICO 子問題</h3>
+  <p>對應李女士的疑問,預先設定四個 PICO:<strong>P1 療效</strong>(CGRP mAb vs 安慰劑/口服藥 → 每月偏頭痛天數、≥50% 反應率)、<strong>P2 安全</strong>(嚴重不良事件、心血管/血壓、便祕、停藥)、<strong>P3 MOH</strong>(CGRP±戒斷/預防 vs 常規 → 頭痛天數、逆轉率)、<strong>P4 非藥物</strong>(運動/CBT/生物回饋/正念/針灸/神經調節 vs 對照)。</p>
+
+  <h3>檢索與品質閘</h3>
+  <div class="prisma-strip">
+    <div class="prisma-step"><span class="ps-n">12,338</span><span class="ps-l">四 PICO 檢索命中</span></div>
+    <div class="prisma-step"><span class="ps-n">≥2016</span><span class="ps-l">年限</span></div>
+    <div class="prisma-step"><span class="ps-n">Q1 / CiteScore≥3</span><span class="ps-l">品質閘</span></div>
+    <div class="prisma-step is-final"><span class="ps-n">80</span><span class="ps-l">納入參考(75 + 5 背景)</span></div>
+  </div>
+  <p>每個 PICO 跨<strong>三檢索通道</strong>(PubMed、Scopus,以及以 MEDLINE 主題過濾的 Scopus 作為 Embase 代理)檢索 2016 年起的文獻;以逐篇 <strong>CiteScore≥3 / SJR≥0.5 或策展 Q1/Q2 期刊白名單</strong>作品質閘;對全部符合資格者經 <strong>doi.org 解析驗證 DOI 真實存在</strong>(防杜虛構引用)。</p>
+
+  <h3>二階段篩選 + GRADE</h3>
+  <p>因符合資格者眾,採<strong>二階段篩選</strong>:先以標題+摘要的決定性規則去除明顯離題,再對每 PICO 排序後的高相關 shortlist 由<strong>大型語言模型(Claude)逐篇摘要層級裁定</strong>納入/排除、相關性與研究設計;並強制納入具名指標試驗。各章再依 GRADE 精神評證據確定性(RCT 起評高、觀察性起評低,因偏倚/不一致/間接/不精確而降級,並說明理由),且<strong>每篇核心無 OA 全文的指標試驗均已取得全文逐一核實數字</strong>。
+
+  <h3>Core GRADE 與「最小重要差異(MID)」</h3>
+  <p>本版以 <strong>Core GRADE</strong>(GRADE 工作組 2025 年於 BMJ 推出的精簡版<cite class="ref" data-ref="1"></cite>)評證據確定性。Core GRADE 的核心是先選定「對哪個門檻評確定性」:對 <strong>虛無值(null)</strong>評「效應是否存在」,或對 <strong>最小重要差異(MID)</strong>評「效應是否在臨床上重要」;當 95% 信賴區間<strong>跨越所選門檻</strong>時,即因不精確(imprecision)而降級<cite class="ref" data-ref="2"></cite>。</p>
+  <p>偏頭痛目前<strong>沒有公認的「每月偏頭痛天數(MMD)」MID</strong>(OpenEvidence 交叉查核亦確認,文獻多落在約 2–4 天區間且未經正式 anchor 驗證)。因此各章以下列<strong>臨床重要性錨點</strong>作為 MID 替代,並分別呈現「對 null」與「對 MID」的確定性:<strong>≥50% 反應率(陣發)、≥30%(慢性)</strong>(IHS 試驗指引<cite class="ref" data-ref="3"></cite>)、<strong>絕對天數目標</strong>(IHS 2025 立場:理想為 0、最佳 ≤4 頭痛天/月<cite class="ref" data-ref="4"></cite>;≤4 天為有意義目標<cite class="ref" data-ref="5"></cite>)、<strong>MIDAS</strong>(基線>20 降 −30% 或 −4 分<cite class="ref" data-ref="6"></cite>)、<strong>HIT-6</strong>(組間 −1.5、個體 −2.5~−6 分<cite class="ref" data-ref="7"></cite>)。這正是 Core GRADE 的精髓:同一份數據可能「對 null 精確、對 MID 不精確」。</p>
+  <div class="callout co-evidence"><p>GRADE 等級對照:⊕⊕⊕⊕ 高 · ⊕⊕⊕⊝ 中等 · ⊕⊕⊝⊝ 低 · ⊕⊝⊝⊝ 極低。判定詞(verdict chip)反映「對李女士這個情境,證據怎麼說」;每章 GRADE 後標註所評門檻(對 null / 對 MID)。</p></div>
+
+  <table class="cmp-table">
+    <caption>表二 · Core GRADE 與傳統 GRADE 對照</caption>
+    <thead><tr><th>面向</th><th>傳統 GRADE</th><th>Core GRADE(BMJ 2025 七部系列)</th></tr></thead>
+    <tbody>
+      <tr><td>確定性等級</td><td>高 / 中等 / 低 / 極低</td><td>相同(不變)</td></tr>
+      <tr><td>起始確定性</td><td>RCT 起評「高」;非隨機/觀察性起評「低」</td><td>相同</td></tr>
+      <tr><td>降級域(5)</td><td>偏倚風險、不一致、間接性、不精確、發表偏倚</td><td>相同</td></tr>
+      <tr><td>升級域(3)</td><td>大效應、劑量反應、殘餘混淆方向相反</td><td>相同(特別前置強調「大效應」)</td></tr>
+      <tr><td><strong>評級對象(target)</strong></td><td>常未明確指定</td><td><strong>先明示要評什麼:效應「是否存在(對 null)」或「是否臨床重要(>MID)」</strong></td></tr>
+      <tr><td><strong>不精確性(imprecision)</strong></td><td>常只看 95% CI 是否跨「無效值」</td><td><strong>看 95% CI 是否跨「所選門檻」(null 或 MID)才降級</strong>;依 minimally / partially contextualized 設定門檻</td></tr>
+      <tr><td>結果呈現</td><td>Summary of Findings 表</td><td>SoF 表(Core GRADE 6 規範化呈現)</td></tr>
+      <tr><td>定位</td><td>指引散見多文、隨時間漸趨複雜</td><td>2025 年於 BMJ 推出之精簡版,回歸「核心判斷」</td></tr>
+    </tbody>
+  </table>
+  <p class="grade-note" style="font-size:.85rem">對照表依據 Core GRADE 2<cite class="ref" data-ref="1"></cite>與 GRADE Guidance 34<cite class="ref" data-ref="2"></cite>。</p>
+
+  <div class="pro-only"><span class="audience-tag">專業</span>
+    <p>誠實定位:本評析為 <strong>PICO 驅動的「結構化/優先選文」證據綜述</strong>,非窮盡式系統性回顧——每 PICO 僅就排序後 top-150 進 LLM 裁定;篩選為單輪 LLM(無雙人獨立複篩);未做正式 RoB 2/AMSTAR-2 與本綜述自建之 GRADE SoF 表(各章 GRADE 為精神性評等);未註冊 PROSPERO;Embase 為 Scopus-MEDI 代理(與 Scopus 部分重疊)。這些限制不影響核心臨床結論的方向(四題經 OpenEvidence 獨立查核一致),但讀者應據此解讀證據強度。</p></div>
+
+  <div class="public-only"><span class="audience-tag">民眾</span>
+    <p>白話:我們不是隨便 google,而是有系統地把上萬篇文獻篩到最相關、最可信的幾十篇,而且每篇都確認「這篇論文真的存在」,再幫每個結論標上「證據有多確定」。但也誠實說明:這是 AI 輔助的快速彙整,仍須醫師覆核,不能當作個人處方依據。</p></div>
+</section>
